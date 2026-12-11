@@ -9,7 +9,7 @@
 > Travail pratique de SIG réalisé sous **ArcMap** : identifier, dans la ville de **Zagora (Maroc)**, les zones situées **à moins de 500 m d'une école ET à moins de 500 m d'une pharmacie**, avec les outils *Buffer*, *Union*, *Intersect* et *ModelBuilder*.
 
 <p align="center">
-  <img src="images/carte_finale.png" alt="Carte finale : zones à moins de 500 m d'une école et d'une pharmacie, Zagora" width="600">
+  <img src="images/Zagora.png" alt="Carte finale : zones à moins de 500 m d'une école et d'une pharmacie, Zagora" width="600">
 </p>
 
 ---
@@ -158,7 +158,7 @@ La partie « pharmacies → tampon → intersection » a été reconstruite dans
 ## 📊 Résultats et interprétation
 
 <p align="center">
-  <img src="images/carte_finale.png" alt="Carte finale" width="600">
+  <img src="images/Zagora.png" alt="Carte finale" width="600">
 </p>
 
 **Lecture de la carte :**
@@ -197,7 +197,7 @@ tp-zagora-ecoles-pharmacies/
 ├── README.md
 ├── .gitignore
 ├── images/
-│   ├── carte_finale.png          # Carte exportée depuis ArcMap
+│   ├── Zagora.png          # Carte exportée depuis ArcMap
 │   └── modele_modelbuilder.png   # Capture du modèle exécuté
 ├── data/                         # Couches découpées sur Zagora (optionnel)
 │   ├── routes_utm.*
