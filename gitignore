@@ -1,0 +1,21 @@
+# Verrous et fichiers temporaires ArcGIS
+*.lock
+*.sr.lock
+*.cpg.lock
+~*
+*.tmp
+Thumbs.db
+desktop.ini
+
+# Fichiers d'index et de cache ArcMap
+*.sbn
+*.sbx
+*.shp.xml
+*.mxd.bak
+
+# Données brutes volumineuses (Maroc entier)
+gis_osm_*
+
+# Python
+__pycache__/
+*.pyc
